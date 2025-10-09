@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+  line-height: 1.6;
+}
+
+.resume {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  max-width: 1000px;
+  background: #fff;
+  margin: 40px auto;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+/* --- Sidebar --- */
+.sidebar {
+  background: #f2f2f2;
+  padding: 2rem 1.5rem;
+  border-right: 1px solid #ddd;
+}
+
+.profile {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #333;
+}
+
+.name {
+  font-size: 1.5rem;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.title {
+  color: #666;
+  font-size: 0.95rem;
+  margin-top: 0.3rem;
+}
+
+.sidebar h2 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 0.3rem;
+  color: #333;
+}
+
+.sidebar p, 
+.sidebar li {
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 0.3rem;
+}
+
+.sidebar ul {
+  list-style: none;
+  margin-top: 0.5rem;
+}
+
+.sidebar li::before {
+  content: "• ";
+  color: #999;
+}
+
+/* --- Main Content --- */
+.main-content {
+  padding: 2rem 3rem;
+}
+
+.main-content section {
+  margin-bottom: 2rem;
+}
+
+.main-content h2 {
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.75rem;
+  border-left: 3px solid #000;
+  padding-left: 0.5rem;
+}
+
+.job, .edu-item, .project {
+  margin-bottom: 1.2rem;
+}
+
+.job h3, .edu-item h3, .project h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #000;
+}
+
+.company, .school {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 0.3rem;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+ul li {
+  margin-bottom: 0.4rem;
+}
+
+p {
+  margin-bottom: 0.6rem;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .resume {
+    grid-template-columns: 1fr;
+  }
+  .sidebar {
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+  }
+  .main-content {
+    padding: 1.5rem;
+  }
+}
