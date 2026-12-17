@@ -209,3 +209,30 @@ footer {
   .sidebar { background: #f6f6f6; color: #000; border-right: 1px solid #ddd; }
   .main-content h2::before { background: #000; }
 }
+
+/* Availability badge and employer notes */
+.availability {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.25rem 0.7rem;
+  font-size: 0.85rem;
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 999px;
+}
+
+.company-note {
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-style: italic;
+  margin-top: -0.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.sidebar a, .contact a { color: var(--muted); text-decoration: none; }
+.sidebar a:hover { color: var(--text); }
+.sidebar li strong { color: var(--subtle); font-weight: 600; }
+
+@media print {
+  .availability { border-color: #999; color: #000; }
+}
