@@ -236,3 +236,9 @@ footer {
 @media print {
   .availability { border-color: #999; color: #000; }
 }
+
+.title-sub {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-top: 0.15rem;
+}
